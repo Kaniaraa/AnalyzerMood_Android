@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mood Checker</string>
+
+    <string name="judul">Mood Checker ✨</string>
+    <string name="hint_nama">Ketik namamu di sini...</string>
+    <string name="btn_cek">Cek Mood Sekarang!</string>
+    <string name="hasil">Hasil mood kamu akan muncul di sini</string>
+
+    <string name="error_nama_kosong">Isi nama dulu ya, biar aku tahu siapa kamu!</string>
+</resources>

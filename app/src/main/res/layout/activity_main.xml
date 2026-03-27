@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FAFC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧠"
+            android:textSize="48sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvJudul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:text="Psychological Mood Analyzer"
+            android:textColor="#2D3748"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Siapa nama kamu?"
+                    android:textColor="#718096"
+                    android:layout_marginBottom="8dp"/>
+                <EditText
+                    android:id="@+id/etNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    android:hint="Contoh: Kania"
+                    android:inputType="textPersonName"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1. Perasaanmu terhadap tugas hari ini?"
+                    android:textColor="#2D3748"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp"/>
+                <RadioGroup
+                    android:id="@+id/rgP1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+                    <RadioButton android:id="@+id/rbP1Baik" android:text="Bisa kuhadapi! (💪)"/>
+                    <RadioButton android:id="@+id/rbP1Buruk" android:text="Terasa berat... (😰)"/>
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2. Apakah kamu merasa terhubung dengan orang lain?"
+                    android:textColor="#2D3748"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp"/>
+                <RadioGroup
+                    android:id="@+id/rgP2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+                    <RadioButton android:id="@+id/rbP2Baik" android:text="Ya, merasa didukung (🗣️)"/>
+                    <RadioButton android:id="@+id/rbP2Buruk" android:text="Merasa kesepian (😶)"/>
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3. Apakah kamu merasa fokus saat ini?"
+                    android:textColor="#2D3748"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp"/>
+                <RadioGroup
+                    android:id="@+id/rgP3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+                    <RadioButton android:id="@+id/rbP3Baik" android:text="Fokus sepenuhnya (🧘)"/>
+                    <RadioButton android:id="@+id/rbP3Buruk" android:text="Pikiran berantakan (💭)"/>
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/btnCek"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:backgroundTint="#4A5568"
+                    android:text="Analisis Psikologis Saya"
+                    android:textAllCaps="false"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tvHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:padding="20dp"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:text="Hasil analisis akan muncul di sini..."
+            android:textAlignment="center"
+            android:textColor="#2D3748"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>
